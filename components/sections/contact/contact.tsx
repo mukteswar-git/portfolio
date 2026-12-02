@@ -29,20 +29,12 @@ export function Contact() {
           </header>
         </Reveal>
 
-        <div className="grid gap-4 lg:grid-cols-2 xl:grid-cols-3 xl:gap-6">
+        <div className="grid max-w-3xl gap-4 md:grid-cols-2 xl:gap-6">
           <Reveal delay={0.1}>
             <ContactCard
               title="Email"
               value={CONTACT.email}
               href={`mailto:${CONTACT.email}`}
-            />
-          </Reveal>
-
-          <Reveal delay={0.2}>
-            <ContactCard
-              title="Phone"
-              value={CONTACT.phone}
-              href="tel:+918457043451"
             />
           </Reveal>
 

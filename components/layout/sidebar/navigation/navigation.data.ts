@@ -1,4 +1,12 @@
-import { Home, User, Briefcase, FolderGit2, Code2, Mail } from "lucide-react";
+import {
+  Home,
+  User,
+  Briefcase,
+  FolderGit2,
+  Code2,
+  GraduationCap,
+  Mail,
+} from "lucide-react";
 
 export const NAV_LINKS = [
   {
@@ -25,6 +33,11 @@ export const NAV_LINKS = [
     label: "Skills",
     href: "#skills",
     icon: Code2,
+  },
+  {
+    label: "Credentials",
+    href: "#credentials",
+    icon: GraduationCap,
   },
   {
     label: "Contact",

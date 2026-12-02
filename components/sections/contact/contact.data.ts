@@ -4,13 +4,11 @@ export const CONTACT = {
   title: "Let's build something great together.",
 
   description:
-    "I'm currently open to full-time opportunities, internships, and freelance projects. If you'd like to discuss a project, collaboration, or opportunity, I'd be happy to hear from you.",
+    "I'm currently open to full-time Software Engineer roles and select freelance projects. If you'd like to discuss an engineering opportunity or collaboration, I'd be happy to hear from you.",
 
   email: "mukteswart5@gmail.com",
 
-  phone: "+91 8457043451",
-
-  location: "Nilgiri, Balasore, Odisha, India",
+  location: "Odisha, India (Open to Relocation)",
 
   socials: [
     {

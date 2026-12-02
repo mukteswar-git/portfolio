@@ -20,9 +20,13 @@ export function Projects() {
             </h2>
           </header>
 
-          <FeaturedProject project={PROJECTS.featured} />
-
-          <FeaturedProject project={PROJECTS.teamAccessControl} />
+          {PROJECTS.items.map((project, index) => (
+            <FeaturedProject
+              key={project.title}
+              project={project}
+              priority={index === 0}
+            />
+          ))}
 
           <Reveal>
             <MoreProjects />

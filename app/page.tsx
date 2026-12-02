@@ -4,6 +4,7 @@ import { About } from "@/components/sections/about";
 import { Experience } from "@/components/sections/experience";
 import { Projects } from "@/components/sections/projects";
 import { Skills } from "@/components/sections/skills";
+import { Credentials } from "@/components/sections/credentials";
 import { Contact } from "@/components/sections/contact";
 import { MobileHeader } from "@/components/layout/mobile-header";
 import { Footer } from "@/components/layout/footer";
@@ -21,6 +22,7 @@ export default function HomePage() {
           <Experience />
           <Projects />
           <Skills />
+          <Credentials />
           <Contact />
           <Footer />
         </main>

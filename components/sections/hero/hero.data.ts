@@ -13,7 +13,7 @@ export const HERO = {
   name: "Mukteswar Tripathy",
   title: "Full-Stack Developer",
   description:
-    "I build modern, responsive web applications using React, Next.js, TypeScript, and Node.js. I focus on clean architecture, reliable APIs, and turning ideas into practical software.",
+    "I architect and ship production web applications, stateful authentication systems, and developer tooling using Next.js, TypeScript, Node.js, PostgreSQL, and Redis.",
 
   actions: [
     {

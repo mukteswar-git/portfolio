@@ -6,7 +6,11 @@ export function useScrollSpy() {
   const [activeSection, setActiveSection] = useState("home");
 
   useEffect(() => {
-    const sections = document.querySelectorAll<HTMLElement>("section[id]");
+    const sections = Array.from(
+      document.querySelectorAll<HTMLElement>("section[id]"),
+    );
+
+    if (sections.length === 0) return;
 
     const observer = new IntersectionObserver(
       (entries) => {
@@ -19,14 +23,29 @@ export function useScrollSpy() {
         }
       },
       {
-        threshold: [0.25, 0.5, 0.75],
-        rootMargin: "-20% 0px -40% 0px",
+        threshold: [0.1, 0.25, 0.5],
+        rootMargin: "-15% 0px -35% 0px",
       },
     );
 
     sections.forEach((section) => observer.observe(section));
 
-    return () => observer.disconnect();
+    const handleScroll = () => {
+      const reachedBottom =
+        window.innerHeight + window.scrollY >=
+        document.documentElement.scrollHeight - 24;
+
+      if (reachedBottom) {
+        setActiveSection(sections[sections.length - 1].id);
+      }
+    };
+
+    window.addEventListener("scroll", handleScroll, { passive: true });
+
+    return () => {
+      observer.disconnect();
+      window.removeEventListener("scroll", handleScroll);
+    };
   }, []);
 
   return activeSection;

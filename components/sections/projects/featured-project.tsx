@@ -6,13 +6,17 @@ import GithubIcon from "@/app/assets/icons/tools/github.svg";
 import { buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
-import { PROJECTS } from "./projects.data";
+import type { ProjectItem } from "./projects.data";
 
 type FeaturedProjectProps = {
-  project: typeof PROJECTS.featured | typeof PROJECTS.teamAccessControl;
+  project: ProjectItem;
+  priority?: boolean;
 };
 
-export function FeaturedProject({ project }: FeaturedProjectProps) {
+export function FeaturedProject({
+  project,
+  priority = false,
+}: FeaturedProjectProps) {
   return (
     <article className="overflow-hidden rounded-2xl border bg-card p-6 transition-all duration-300 hover:shadow-lg sm:p-8">
       <div className="grid gap-8 xl:grid-cols-[1.2fr_1fr] xl:items-center xl:gap-10">
@@ -21,7 +25,7 @@ export function FeaturedProject({ project }: FeaturedProjectProps) {
             src={project.image}
             alt={project.title}
             className="h-auto w-full scale-[1.02] object-cover transition-transform duration-300 hover:scale-[1.01]"
-            priority
+            priority={priority}
           />
         </div>
 
@@ -68,9 +72,28 @@ export function FeaturedProject({ project }: FeaturedProjectProps) {
               rel="noopener noreferrer"
               className={cn(buttonVariants({ size: "lg" }), "justify-center")}
             >
-              Live Demo
+              {project.liveLabel ?? "Live Demo"}
               <ArrowUpRight className="ml-2 size-4" />
             </Link>
+
+            {project.secondaryLinks?.map((link) => (
+              <Link
+                key={link.href}
+                href={link.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={cn(
+                  buttonVariants({
+                    variant: "secondary",
+                    size: "lg",
+                  }),
+                  "justify-center",
+                )}
+              >
+                {link.label}
+                <ArrowUpRight className="ml-2 size-4" />
+              </Link>
+            ))}
 
             <Link
               href={project.github}

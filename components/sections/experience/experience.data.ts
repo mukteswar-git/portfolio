@@ -1,28 +1,28 @@
 export const EXPERIENCE = {
   badge: "Experience",
 
-  title: "Hands-on experience in software development and automation.",
+  title: "Hands-on experience in full-stack engineering and automation.",
 
   items: [
     {
       role: "Software Development Intern",
       company: "Intense Technologies Limited",
-      duration: "Jan 2025 – May 2025",
+      duration: "Mar 2025 – Apr 2025",
 
       description: [
-        "Contributed to the development of a Parent & Student Grievance System web application as part of the Skill Odisha Government Internship Program.",
-        "Designed user interface mockups in Figma and collaborated with cross-functional development teams.",
-        "Developed and tested RESTful CRUD APIs using Spring Boot and Postman.",
-        "Gained practical exposure to enterprise application development using React.js, Spring Boot, and REST APIs.",
+        "Developed modules for the Parent & Student Grievance Redressal System web application using React.js, React Router v6, and React Native under the Odisha Skill Development Authority program.",
+        "Built and tested RESTful CRUD APIs with Spring Boot and Postman to manage institutional grievance workflows.",
+        "Designed responsive UI views in Figma and collaborated with engineering mentors on component architecture and API integration.",
       ],
 
       technologies: [
+        "React.js",
+        "React Router",
+        "React Native",
         "Java",
         "Spring Boot",
-        "React.js",
-        "Postman",
-        "Figma",
         "REST APIs",
+        "Figma",
       ],
     },
 
@@ -32,18 +32,12 @@ export const EXPERIENCE = {
       duration: "Dec 2024 – Jan 2025",
 
       description: [
-        "Developed automation workflows using UiPath to streamline repetitive business processes.",
-        "Built email automation and data extraction workflows for process automation tasks.",
-        "Tested and optimized RPA workflows while gaining hands-on experience in business process automation.",
+        "Developed Robotic Process Automation (RPA) workflows using UiPath to automate repetitive operational tasks.",
+        "Built automated email processing and structured data extraction pipelines.",
+        "Tested, debugged, and optimized automation sequences for reliability.",
       ],
 
-      technologies: [
-        "UiPath",
-        "RPA",
-        "Automation",
-        "Email Automation",
-        "Data Scraping",
-      ],
+      technologies: ["UiPath", "RPA", "Process Automation", "Data Extraction"],
     },
   ],
 } as const;

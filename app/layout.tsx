@@ -24,22 +24,21 @@ export const metadata: Metadata = {
   },
 
   description:
-    "Portfolio of Mukteswar Tripathy, a Full-Stack Developer specializing in React, Next.js, TypeScript, Node.js, and PostgreSQL. Explore projects, experience, and technical skills.",
+    "Portfolio of Mukteswar Tripathy, a Full-Stack Developer specializing in Next.js, TypeScript, Node.js, PostgreSQL, Redis, and Docker. Explore ArkRealm, ClashLens, and backend systems.",
 
   keywords: [
     "Mukteswar Tripathy",
     "Full Stack Developer",
-    "Frontend Developer",
-    "React",
     "Next.js",
+    "React",
     "TypeScript",
-    "JavaScript",
     "Node.js",
     "Express",
     "PostgreSQL",
-    "Tailwind CSS",
+    "Redis",
+    "Docker",
+    "ArkRealm",
     "Portfolio",
-    "Web Developer",
   ],
 
   authors: [

@@ -1,20 +1,20 @@
 export const ABOUT = {
   badge: "About Me",
 
-  title: "Building reliable web applications with modern technologies.",
+  title: "Engineering reliable full-stack systems from database to UI.",
 
   paragraphs: [
-    "I'm a Full-Stack Developer focused on building scalable, responsive, and user-friendly web applications. I enjoy transforming ideas into production-ready solutions using modern JavaScript and TypeScript technologies.",
+    "I'm a Full-Stack Developer focused on building scalable, secure, and responsive web applications with TypeScript, Next.js, Node.js, PostgreSQL, and Redis. From multi-device session engines and multi-tenant RBAC APIs to live analytics platforms and npm CLI tools, I enjoy owning systems end-to-end.",
 
-    "I value clean architecture, reusable components, and maintainable code. I'm continuously improving my skills through real-world projects while exploring modern web technologies and best practices.",
+    "I prioritize clean architecture, strict type safety, and predictable performance—backed by automated integration testing, Docker workflows, and production Linux deployments.",
   ],
 
   highlights: [
-    "Full-Stack Development",
-    "Responsive Design",
-    "Clean Architecture",
-    "REST API Integration",
-    "Performance Optimization",
-    "Reusable Components",
+    "Full-Stack TypeScript",
+    "Auth & Session Security",
+    "PostgreSQL & Redis",
+    "REST API Architecture",
+    "Next.js App Router",
+    "Docker & Linux Deployments",
   ],
 } as const;
